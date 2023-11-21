@@ -90,6 +90,8 @@ href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml
 
 ***
 
+Fluxo de Exceção
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -109,9 +111,9 @@ href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml
 <body link="#0563C1" vlink="#954F72">
 
 
-Ação | Resposta do   Sistema
--- | --
-Usuário   insere números no nome ou um domínio de email incorreto | O sistema se recusa a aceitar os dados   incorretos
+  | Ação | Resposta do   Sistema
+-- | -- | --
+1 | Usuário   insere números no nome ou um domínio de email incorreto | O sistema se recusa a aceitar os dados   incorretos
 
 
 
