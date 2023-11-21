@@ -46,7 +46,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{font-size:9.6pt;
 	font-weight:600;
 	font-family:"Segoe UI", sans-serif;
@@ -54,7 +54,7 @@ td
 	text-align:center;
 	border:.5pt solid windowtext;
 	white-space:normal;}
-.xl64
+.xl66
 	{font-size:9.6pt;
 	font-family:"Segoe UI", sans-serif;
 	mso-font-charset:0;
