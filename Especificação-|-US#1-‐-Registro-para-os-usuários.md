@@ -104,3 +104,14 @@ Critérios de Aceitação | Dado que estou na página de cadastro,   quando pree
 
 
 ***
+
++------+-----------------------------+----------------------------------------+
+| Ator | Ação                        | Resposta do Sistema                    |
++------+-----------------------------+----------------------------------------+
+|   1  | Usuário insere o nome       | Sistema salva dados até verificação   |
+|   3  | Usuário insere o e-mail     | Sistema salva dados até verificação   |
+|   5  | Usuário insere a senha      | Sistema salva dados até verificação   |
+|   7  | Usuário insere o número     | Sistema salva dados até verificação   |
+|   9  | Usuário insere local padrão | Sistema salva dados até verificação   |
+|  11  | Usuário clica em enviar     | Sistema salva os dados                |
++------+-----------------------------+----------------------------------------+
