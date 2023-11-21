@@ -27,8 +27,6 @@ Condição   Pós: | O   aplicativo deve permitir que o jogador descreva seu pro
 Critérios de Aceitação: | Dado que o jogador pode fazer um   relatório descrevendo os problemas que enfrentou, Quando ele reserva um   parque de diversões ou já reservou e enfrentou problemas com o proprietário   do parque. Então ele faz um relatório e envia para o administrador do aplicativo   para resolver os problemas. Se o administrador não tiver nenhuma solução, ele   pode excluir o parque de diversões. Se o problema for resolvido, o   administrador pode reativar o parque.
 Condição   Pós: | O   aplicativo deve permitir que o jogador veja os parques de diversões   disponíveis e seus horários, seja perto dele, em uma área específica ou   todos.
 Critérios de Aceitação: | Dado que o jogador pode buscar parques   de diversões mais próximos para reservar, Quando o jogador clica no ícone de   pesquisa. Então ele pode encontrar os parques de diversões e filtrá-los pelas   horas e data que selecionar.
-Condição Pós | O   jogador paga o valor da reserva ao proprietário do parque usando a carteira   digital.
-Critérios de Aceitação | Dado que o jogador transfere dinheiro   para o proprietário do parque usando a carteira digital, Quando o jogador   insere seu ID ou número da conta e escreve a senha, Então o jogador paga o   valor da reserva ao proprietário do parque.
 
 
 
