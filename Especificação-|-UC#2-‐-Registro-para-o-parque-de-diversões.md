@@ -33,6 +33,7 @@ Critérios de Aceitação | Dado que o proprietário do parque de   diversões e
 </html>
 
 ***
+Fluxo Principal
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -69,6 +70,7 @@ href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml
 </html>
 
 ***
+Fluxo de Exceção
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
