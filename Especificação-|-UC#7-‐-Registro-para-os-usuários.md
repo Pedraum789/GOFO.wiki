@@ -25,8 +25,6 @@ Descrição: | Como   jogador, gostaria de poder relatar problemas que enfrentei
 Condição   Prévia: | O   jogador deve estar registrado no sistema para fazer um relatório.
 Condição   Pós: | O   aplicativo deve permitir que o jogador descreva seu problema ao reservar um   parque de diversões ou quando já reservou e enfrentou problemas com o   proprietário do parque.
 Critérios de Aceitação: | Dado que o jogador pode fazer um   relatório descrevendo os problemas que enfrentou, Quando ele reserva um   parque de diversões ou já reservou e enfrentou problemas com o proprietário   do parque. Então ele faz um relatório e envia para o administrador do aplicativo   para resolver os problemas. Se o administrador não tiver nenhuma solução, ele   pode excluir o parque de diversões. Se o problema for resolvido, o   administrador pode reativar o parque.
-Condição   Pós: | O   aplicativo deve permitir que o jogador veja os parques de diversões   disponíveis e seus horários, seja perto dele, em uma área específica ou   todos.
-Critérios de Aceitação: | Dado que o jogador pode buscar parques   de diversões mais próximos para reservar, Quando o jogador clica no ícone de   pesquisa. Então ele pode encontrar os parques de diversões e filtrá-los pelas   horas e data que selecionar.
 
 
 
