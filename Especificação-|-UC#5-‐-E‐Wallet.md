@@ -88,8 +88,9 @@ href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml
 <body link="#0563C1" vlink="#954F72">
 
 
-1 | O   jogador insere uma senha ou ID incorreto | 2- O   sistema solicita que o jogador insira novamente o ID e a senha
+  | Ação | Resposta do   Sistema
 -- | -- | --
+1 | O   jogador insere uma senha ou ID incorreto | 2- O   sistema solicita que o jogador insira novamente o ID e a senha
 3 | O   jogador envia dinheiro, mas não é suficiente | 4- O sistema recusa a reserva e   solicita que o jogador tenha dinheiro suficiente para a reserva do parque
 
 
@@ -97,3 +98,4 @@ href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml
 </body>
 
 </html>
+
