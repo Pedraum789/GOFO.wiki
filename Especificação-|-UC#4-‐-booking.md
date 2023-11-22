@@ -25,7 +25,7 @@ Acceptance Criteria | Given Player do the playground booking   When player choos
 
 Fluxo Principal
 
-f]-->
+
 </head>
 
 <body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
