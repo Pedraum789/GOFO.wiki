@@ -36,6 +36,9 @@
 
 ### Fluxo principal
 
+## Fluxo de exceção
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/948159e5-1739-4753-a8d9-e9865699bcb5)
+
 ## UC#5 ‐ E‐Wallet
 
 ### Fluxo principal
