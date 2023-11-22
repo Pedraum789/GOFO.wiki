@@ -22,6 +22,11 @@
 ## UC#2 ‐ Registration for the playground
 
 ### Fluxo principal
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/cec77e19-dc5b-4629-ac23-c44f75d59cb1)
+
+### Fluxo de exceção
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/33a7d333-4dfa-4cbd-9861-ccb9dbe83420)
+
 
 ## UC#3 ‐ Cancel booking
 
