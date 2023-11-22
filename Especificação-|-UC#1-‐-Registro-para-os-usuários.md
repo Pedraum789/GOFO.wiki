@@ -1,104 +1,63 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
+<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
 
 
-  | UC #1
+User Story   ID | US #1
 -- | --
-Nome | Registro para os usuários
-Atores | Jogador, proprietário do playground
-Descrição | Como jogador, proprietário do playground,   gostaria de poder inserir minhas informações para criar meu perfil. Eu   adicionarei meu nome, ID, senha, e-mail, número de telefone e localização   padrão como minhas informações para ter um perfil.
-Condição Prévia | Informações dos usuários para se registrar   no sistema
-Condição Pósvia | Página de Perfil do Usuário
-Critérios de   Aceitação | Dado que estou   na página de cadastro, quando preencho o "Nome de Usuário" e   "Senha" e "e-mail" e outros campos com minhas credenciais   de autenticação e clico no botão de Cadastro, então o sistema criará um   perfil para mim
+User Story Name | Registration for the users
+Actors | Player, playground owner
+Description | As a Player, playground owner   I like to be able to enter my information’s to create my   profile   So I will add my name,   id, password, e-mail, phone number and default location as my   information’s to have profile.
+Per condition | Users information’s to register in system
+Post condition | User Profile page
+Acceptance Criteria | Given I’m on the Sign-up page   When I fill in the “Username” and “Password” and   “e-mail” and another fields with   my authentication credentials and I click   the Sign- up button   Then the system will create   profile for me
 
 
-
+<!--EndFragment-->
 </body>
 
-</html>
 
 
 ***
 Fluxo Principal
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
 
 
-  | Ação | Resposta do   Sistema
--- | -- | --
-1 | Usuário   insere o nome | Sistema   salva os dados até a verificação
-3 | Usuário   insere o e-mail | Sistema   salva os dados até a verificação
-5 | Usuário   insere a senha | Sistema   salva os dados até a verificação
-7 | Usuário   insere o número | Sistema   salva os dados até a verificação
-9 | Usuário   insere a localização padrão | Sistema   salva os dados até a verificação
-11 | Usuário   clica em enviar | Sistema salva os dados
+<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
+
+
+Actor Action | System Response
+-- | --
+1- user   Enter the name | 2- system save   the data until   the verification
+3- user   Enter the e-mail | 4- system save   the data until   the verification
+5- user   Enter the password | 6- system save   the data until   the verification
+7- user Enter the   number | 8- system save   the data until   the verification
+9- user Enter the default location | 10- system save the data   until the verification
+11- user   will click submit | 11- system save   the data
 
 
 
+<!--EndFragment-->
 </body>
 
-</html>
 
 ***
 
 Fluxo de Exceção
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
+<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
 
 
-  | Ação | Resposta do   Sistema
--- | -- | --
-1 | Usuário   insere números no nome ou um domínio de email incorreto | O sistema se recusa a aceitar os dados   incorretos
+Actor Action | System Response
+-- | --
+1- user enter numbers in the name   or wrong   email domain | 2- The system   refuse to take the wrong   data
 
 
 
+<!--EndFragment-->
 </body>
 
 </html>
+
