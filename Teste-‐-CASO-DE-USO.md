@@ -14,8 +14,10 @@
 ## UC#1 ‐ Registration for the users
 
 ### Fluxo principal
-
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/81302e05-4b35-4953-ae37-bd25f17bfe15)
+
+### Fluxo de exceção
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/00a87208-6985-428c-9cdc-adb962c819ff)
 
 ## UC#2 ‐ Registration for the playground
 
