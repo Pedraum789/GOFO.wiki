@@ -1,101 +1,63 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
 
 
-  | UC #5
+<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
+
+
+User Story   ID | US #5
 -- | --
-Nome | E-Wallet
-Ator | Jogador,   Proprietário do Parque
-Descrição | Como   jogador ou proprietário do parque, gostaria de poder transferir dinheiro para   o proprietário do parque. Dessa forma, poderei pagar o valor da reserva   usando a carteira digital.
-Condição   Prévia | O   jogador está registrado na aplicação e tem uma reserva no parque.
-Condição   Pós | O   jogador paga o valor da reserva ao proprietário do parque usando a carteira   digital.
-Critérios de Aceitação | Dado que o jogador transfere dinheiro   para o proprietário do parque usando a carteira digital, Quando o jogador   insere seu ID ou número da conta e escreve a senha, Então o jogador paga o   valor da reserva ao proprietário do parque.
+User Story   Name | ewallet
+Actors | Player, playground owner
+Description | As a player, playground owner   I like   to be able to give the playground owner   the money of booking   So I will pay the money by ewallet
+Per condition | The Player   has registered in the application and has reservation the playground
+Post condition | Pay the money   to the playground owner
+Acceptance Criteria | Given Player gives the money   to the playground owner by ewallet   When player write his id or number   account and write   the password.   Then player pay the money   to the playground owner
 
 
 
+<!--EndFragment-->
 </body>
 
-</html>
+
 
 ***
 
 Fluxo Principal
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
 
 
-  | Ação | Resposta do   Sistema
--- | -- | --
-1 | O   jogador insere o ID e a senha | 2- O   sistema verifica o ID e a senha
-3 | O   jogador envia o dinheiro da reserva | 4- O sistema verifica a quantia de   dinheiro e o envia para a conta do proprietário do parque
+<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
+
+
+Actor Action | System Response
+-- | --
+1- The player write   the id and   the password | 2-the system check   the id and the password
+3- -the player send   the money of the booking | 4-the system check   the amount of money and   sent it the playground owner account
 
 
 
+<!--EndFragment-->
 </body>
 
-</html>
 
 ***
 Fluxo de Exceção
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Ufal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
+<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
 
 
-  | Ação | Resposta do   Sistema
--- | -- | --
-1 | O   jogador insere uma senha ou ID incorreto | 2- O   sistema solicita que o jogador insira novamente o ID e a senha
-3 | O   jogador envia dinheiro, mas não é suficiente | 4- O sistema recusa a reserva e   solicita que o jogador tenha dinheiro suficiente para a reserva do parque
+Actor Action | System Response
+-- | --
+1-the player   write wrong password or id | 2- The system asks   enter your id and your password again
+3- the   player send the money but   not enough | 4-the system   refuse the booking and asks you that you should have enough money   to the   booking the playground
 
 
 
+<!--EndFragment-->
 </body>
 
-</html>
+
 
