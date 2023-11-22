@@ -1,66 +1,22 @@
-#Caso de Uso
+# Caso de Uso
 
-## Deposit
-
-![image](https://github.com/Pedraum789/GOFO/assets/35739467/ba82e022-2735-492a-be0d-5021fb9e4229)
-
-## Withdraw
-
-
-
-## Avalable
-
-
-
-## Registration
+## UC#1 ‐ Registration for the users
 
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/81302e05-4b35-4953-ae37-bd25f17bfe15)
 
+## UC#2 ‐ Registration for the playground
 
-## Cancel Booking
+## UC#3 ‐ Cancel booking
 
+## UC#4 ‐ booking
 
+## UC#5 ‐ E‐Wallet
 
-## Send Invitation
+## UC#6 ‐ Search For Playground
 
+## UC#7 ‐ Reporting
 
+## UC#8 ‐ Create Team
 
-## Create Team
-
-Não existe validação para crição de time
-
-## Reporting - Suspending playground - Delete playground
-
-
-
-## Reporting - Suspending playground - Re-active Playground
-
-
-
-## Booking - Data Approval
-
-
-
-## Booking - Paying the amount
-
-
-
-## Booking - Checking time slots
-
-
-
-## Booking - Checking avalable grounds
-
-
-
-## Booking - Calculating the total price
-
-
-
-## Make Payment
-
-
-
-## Search for PlayGrounds
 
 
