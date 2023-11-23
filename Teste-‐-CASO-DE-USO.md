@@ -2,10 +2,10 @@
 
 | Especificação | Fluxo | Esperado | Obtido |
 | ------- | -------- | -------- | -------- |
-| UC#1 | Principal | | |
-| UC#1 | Exceção | | |
-| UC#2 | Principal | | |
-| UC#2 | Exceção | | |
+| UC#1 | Principal | Usuário faz o cadastro sem erros | Usuário fez o cadastro sem erros |
+| UC#1 | Exceção | Usuário utiliza número ao invés de letras e o sistema retorna erro | Usuário utilizou número ao invés de letras e o sistema retornou erro |
+| UC#2 | Principal | Adicionar o playground corretamente | Adicionado o playground corretamente |
+| UC#2 | Exceção | Ao não utilizar corretamente os campos, deve mostrar um erro | Não mostrou erro ao utilizar os campos incorretamente |
 | UC#3 | Principal | | |
 | UC#3 | Exceção | | |
 | UC#4 | Principal | | |
