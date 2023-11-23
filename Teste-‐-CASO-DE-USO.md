@@ -1,15 +1,23 @@
 # Caso de Uso
 
-| Especificação | Esperado | Obtido |
-| ------- | -------- | -------- |
-| UC#1 | | |
-| UC#2 | | |
-| UC#3 | | |
-| UC#4 | | |
-| UC#5 | | |
-| UC#6 | | |
-| UC#7 | | |
-| UC#8 | | |
+| Especificação | Fluxo | Esperado | Obtido |
+| ------- | -------- | -------- | -------- |
+| UC#1 | Principal | | |
+| UC#1 | Exceção | | |
+| UC#2 | Principal | | |
+| UC#2 | Exceção | | |
+| UC#3 | Principal | | |
+| UC#3 | Exceção | | |
+| UC#4 | Principal | | |
+| UC#4 | Exceção | | |
+| UC#5 | Principal | | |
+| UC#5 | Exceção | | |
+| UC#6 | Principal | | |
+| UC#6 | Exceção | | |
+| UC#7 | Principal | | |
+| UC#7 | Exceção | | |
+| UC#8 | Principal | | |
+| UC#8 | Exceção | | |
 
 ## UC#1 ‐ Registration for the users
 
