@@ -9,12 +9,12 @@
 | UC#3 | Principal | | |
 | UC#3 | Exceção | | |
 | UC#4 | Principal | | |
-| UC#4 | Exceção | | |
+| UC#4 | Exceção | Ao indicar um playground não cadastrado, retornar um erro | Ao indicar um playgroung não cadastrado o sistema retornou erro |
 | UC#5 | Principal | | |
 | UC#5 | Exceção | | |
 | UC#6 | Principal | | |
 | UC#6 | Exceção | | |
-| UC#7 | Principal | | |
+| UC#7 | Principal | Ao enviar um report deve enviar um email para o usuário que foi solicitado o report | Não foi enviado o email para o usuário e o sistema permitiu que foi adicionado o report para o usuário logado |
 | UC#7 | Exceção | | |
 | UC#8 | Principal | | |
 | UC#8 | Exceção | | |
@@ -44,7 +44,7 @@
 
 ### Fluxo principal
 
-## Fluxo de exceção
+### Fluxo de exceção
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/948159e5-1739-4753-a8d9-e9865699bcb5)
 
 ## UC#5 ‐ E‐Wallet
