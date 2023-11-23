@@ -51,6 +51,11 @@
 
 ### Fluxo principal
 
+![image](https://github.com/Pedraum789/GOFO/assets/101369072/2c2ae490-9ecb-47c1-94a2-27f6d33b1d6c)
+
+
+
+
 ## UC#8 ‐ Create Team
 
 ### Fluxo principal
