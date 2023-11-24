@@ -72,4 +72,5 @@
 ### Fluxo principal
 
 
+![image](https://github.com/Pedraum789/GOFO/assets/101369072/1b19c33f-698a-438d-a93d-fe1563a02462)
 
