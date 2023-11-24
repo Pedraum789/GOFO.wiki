@@ -7,7 +7,7 @@
 | UC#2 | Principal | Adicionar o playground corretamente | Adicionado o playground corretamente |
 | UC#2 | Exceção | Ao não utilizar corretamente os campos, deve mostrar um erro | Não mostrou erro ao utilizar os campos incorretamente |
 | UC#3 | Principal | O usuário cancela o booking do playground| O usuário não consegue acessar o playground para fazer o booking, muito menos cancelar |
-| UC#3 | Exceção | | |
+| UC#3 | Exceção | O usuário cancela o booking do playground e o sistema diz que não pode cancelar no momento | O usuário não consegue acessar o playground para fazer o booking, muito menos cancelar |
 | UC#4 | Principal | O usuário tenta fazer um booking do playground criado | O usuário não consegue acessar o booking criado |
 | UC#4 | Exceção | Ao indicar um playground não cadastrado, retornar um erro | Ao indicar um playgroung não cadastrado o sistema retornou erro |
 | UC#5 | Principal | O usuário tem que depositar para o booking | O usuário depositou para o booking |
