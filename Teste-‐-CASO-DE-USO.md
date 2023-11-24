@@ -51,6 +51,9 @@
 
 ### Fluxo principal
 
+![image](https://github.com/Pedraum789/GOFO/assets/101369072/2ec17c10-ad30-469a-998d-e4abfe1e6141)
+
+
 ## UC#6 ‐ Search For Playground
 
 ### Fluxo principal
