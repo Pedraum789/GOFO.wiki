@@ -12,10 +12,10 @@
 | UC#4 | Exceção | Ao indicar um playground não cadastrado, retornar um erro | Ao indicar um playgroung não cadastrado o sistema retornou erro |
 | UC#5 | Principal | O usuário tem que depositar para o booking | O usuário depositou para o booking |
 | UC#5 | Exceção | O usuário tem que depositar uma quantia não equivalente e diz que não é possível | O usuário deposita mesmo com o valor sendo menos do que o permitido |
-| UC#6 | Principal | O usuário deve buscar o playgorund | O usuário não ocnseguiu buscar o playground |
-| UC#6 | Exceção | | |
+| UC#6 | Principal | O usuário deve buscar o playgorund | O usuário não conseguiu buscar o playground |
+| UC#6 | Exceção | O usuario tenta buscar algum playground que não está perto | O usuário não consegue buscar nenhum playground |
 | UC#7 | Principal | Ao enviar um report deve enviar um email para o usuário que foi solicitado o report | Não foi enviado o email para o usuário e o sistema permitiu que foi adicionado o report para o usuário logado |
-| UC#7 | Exceção | | |
+| UC#7 | Exceção | Ao enviar um report, deve ser enviado para um adm, e o adm deve conseguir visualizar essa mensagem e tenta apagar o playground | Não foi enviado o email para o usuário adm, logo não tem como ser apagado o playground |
 | UC#8 | Principal | Cria um time e envia um email para o membro | Criou o time, mas não enviou o email |
 | UC#8 | Exceção | Cria um time e envia não envia o email para o lider | Criou o time, mas não enviou o email para o lider |
 
@@ -70,7 +70,7 @@
 
 ## UC#7 ‐ Reporting
 
-### Fluxo principal
+### Fluxo principal/Fluxo exceção
 
 ![image](https://github.com/Pedraum789/GOFO/assets/101369072/2c2ae490-9ecb-47c1-94a2-27f6d33b1d6c)
 
