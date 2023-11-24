@@ -38,11 +38,11 @@
 
 ## UC#3 ‐ Cancel booking
 
-### Fluxo principal
+### Fluxo principal/Fluxo exceção
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/5eddc5ad-28b3-441c-89f6-c6af2d8c6865)
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/d2461c4a-7f9d-4fe0-b2eb-c166e31ccd69)
 
-## UC#4 ‐ booking
+## UC#4 ‐ Booking
 
 ### Fluxo principal
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/5abeccec-4c2c-4088-ae39-a28efb1ff018)
