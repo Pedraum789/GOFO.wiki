@@ -6,18 +6,18 @@
 | UC#1 | Exceção | Usuário utiliza número ao invés de letras e o sistema retorna erro | Usuário utilizou número ao invés de letras e o sistema retornou erro |
 | UC#2 | Principal | Adicionar o playground corretamente | Adicionado o playground corretamente |
 | UC#2 | Exceção | Ao não utilizar corretamente os campos, deve mostrar um erro | Não mostrou erro ao utilizar os campos incorretamente |
-| UC#3 | Principal | | |
+| UC#3 | Principal | O usuário cancela o booking do playground| O usuário não consegue acessar o playground para fazer o booking, muito menos cancelar |
 | UC#3 | Exceção | | |
-| UC#4 | Principal | | |
+| UC#4 | Principal | O usuário tenta fazer um booking do playground criado | O usuário não consegue acessar o booking criado |
 | UC#4 | Exceção | Ao indicar um playground não cadastrado, retornar um erro | Ao indicar um playgroung não cadastrado o sistema retornou erro |
-| UC#5 | Principal | | |
+| UC#5 | Principal | O usuário tem que depositar para o booking | O usuário depositou para o booking |
 | UC#5 | Exceção | | |
-| UC#6 | Principal | | |
+| UC#6 | Principal | O usuário deve buscar o playgorund | O usuário não ocnseguiu buscar o playground |
 | UC#6 | Exceção | | |
 | UC#7 | Principal | Ao enviar um report deve enviar um email para o usuário que foi solicitado o report | Não foi enviado o email para o usuário e o sistema permitiu que foi adicionado o report para o usuário logado |
 | UC#7 | Exceção | | |
-| UC#8 | Principal | Cria um time e envia um email para o membro | Criou o time mas não enviou o email |
-| UC#8 | Exceção | | |
+| UC#8 | Principal | Cria um time e envia um email para o membro | Criou o time, mas não enviou o email |
+| UC#8 | Exceção | Cria um time e envia não envia o email para o lider | Criou o time, mas não enviou o email para o lider |
 
 ## UC#1 ‐ Registration for the users
 
@@ -39,10 +39,14 @@
 ## UC#3 ‐ Cancel booking
 
 ### Fluxo principal
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/5eddc5ad-28b3-441c-89f6-c6af2d8c6865)
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/d2461c4a-7f9d-4fe0-b2eb-c166e31ccd69)
 
 ## UC#4 ‐ booking
 
 ### Fluxo principal
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/5abeccec-4c2c-4088-ae39-a28efb1ff018)
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/3849720c-7c31-46db-b836-022904c48fc2)
 
 ### Fluxo de exceção
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/948159e5-1739-4753-a8d9-e9865699bcb5)
@@ -67,14 +71,11 @@
 
 ![image](https://github.com/Pedraum789/GOFO/assets/101369072/2c2ae490-9ecb-47c1-94a2-27f6d33b1d6c)
 
-
-
-
 ## UC#8 ‐ Create Team
 
 ### Fluxo principal
 ![image](https://github.com/Pedraum789/GOFO/assets/35739467/be9686fe-3bff-451f-8f48-0ea9a86e984d)
 
-
-![image](https://github.com/Pedraum789/GOFO/assets/101369072/1b19c33f-698a-438d-a93d-fe1563a02462)
+### Fluxo exceção
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/c3fdf971-2b9f-400b-92d3-dcb70b7cb06f)
 
