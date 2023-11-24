@@ -54,6 +54,9 @@
 ## UC#6 ‐ Search For Playground
 
 ### Fluxo principal
+![image](https://github.com/Pedraum789/GOFO/assets/101369072/06affb74-94e6-4ffd-a142-5a9844b1cb85)
+
+![image](https://github.com/Pedraum789/GOFO/assets/101369072/60ce9407-928d-452a-93ac-d94fc4cb44ac)
 
 ## UC#7 ‐ Reporting
 
