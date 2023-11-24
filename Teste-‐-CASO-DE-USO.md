@@ -11,7 +11,7 @@
 | UC#4 | Principal | O usuário tenta fazer um booking do playground criado | O usuário não consegue acessar o booking criado |
 | UC#4 | Exceção | Ao indicar um playground não cadastrado, retornar um erro | Ao indicar um playgroung não cadastrado o sistema retornou erro |
 | UC#5 | Principal | O usuário tem que depositar para o booking | O usuário depositou para o booking |
-| UC#5 | Exceção | | |
+| UC#5 | Exceção | O usuário tem que depositar uma quantia não equivalente e diz que não é possível | O usuário deposita mesmo com o valor sendo menos do que o permitido |
 | UC#6 | Principal | O usuário deve buscar o playgorund | O usuário não ocnseguiu buscar o playground |
 | UC#6 | Exceção | | |
 | UC#7 | Principal | Ao enviar um report deve enviar um email para o usuário que foi solicitado o report | Não foi enviado o email para o usuário e o sistema permitiu que foi adicionado o report para o usuário logado |
@@ -56,6 +56,9 @@
 ### Fluxo principal
 
 ![image](https://github.com/Pedraum789/GOFO/assets/101369072/2ec17c10-ad30-469a-998d-e4abfe1e6141)
+
+### Fluxo de exceção
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/c94824b9-3ffa-4c0e-b6dc-4c19887e0110)
 
 
 ## UC#6 ‐ Search For Playground
