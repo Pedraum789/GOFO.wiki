@@ -16,7 +16,7 @@
 | UC#6 | Exceção | | |
 | UC#7 | Principal | Ao enviar um report deve enviar um email para o usuário que foi solicitado o report | Não foi enviado o email para o usuário e o sistema permitiu que foi adicionado o report para o usuário logado |
 | UC#7 | Exceção | | |
-| UC#8 | Principal | | |
+| UC#8 | Principal | Cria um time e envia um email para o membro | Criou o time mas não enviou o email |
 | UC#8 | Exceção | | |
 
 ## UC#1 ‐ Registration for the users
@@ -73,6 +73,7 @@
 ## UC#8 ‐ Create Team
 
 ### Fluxo principal
+![image](https://github.com/Pedraum789/GOFO/assets/35739467/be9686fe-3bff-451f-8f48-0ea9a86e984d)
 
 
 ![image](https://github.com/Pedraum789/GOFO/assets/101369072/1b19c33f-698a-438d-a93d-fe1563a02462)
